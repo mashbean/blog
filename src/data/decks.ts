@@ -30,6 +30,15 @@ export interface Deck {
 
 export const decks: Deck[] = [
   {
+    slug: "metagov-twdiw-2026",
+    title: "I helped build Taiwan’s digital ID wallet. After I left the ministry, I kept hacking on it.",
+    event: "Metagov · Workshop on Identity Standards for Deliberation",
+    date: "2026-12-04",
+    location: "New York",
+    lang: "en",
+    featured: true,
+  },
+  {
     slug: "ntcam-2026-publicness",
     title: "去中心化協作 ∩ AI 能動性 ⟶ 知識機構的強健性",
     event: "新北市美術館國際論壇 · NTCAM Forum 2026",
